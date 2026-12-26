@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On the Origin of Complex Life: the Ghostwriter conjecture</title>
+<meta name="description" content="Robert Donald Leonhard's view of the origin of complex life: complex life is a substrate for prokaryotic life. A eukaryotic cell can evolve on its own. A colony of them cannot evolve past a mesh.">
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1b1d21; --muted: #5d636e; --rule: #dcd8cf;
+    --card: #ffffff; --accent: #9a2f2f; --link: #1f5fa8; --tag: #f1ede4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121418; --ink: #e9e7e1; --muted: #a2a7b0; --rule: #2c3038;
+      --card: #191c22; --accent: #e08a7a; --link: #8ab8f0; --tag: #22262e;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 18px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.25rem 5rem; }
+  a { color: var(--link); text-underline-offset: 0.15em; }
+  h1, h2, h3, .label, nav, .links, .stage-num {
+    font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  .label {
+    font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--accent); font-weight: 600; margin: 0 0 0.6rem;
+  }
+  h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.12; margin: 0 0 0.5rem; letter-spacing: -0.01em; }
+  .byline { color: var(--muted); margin: 0 0 2.2rem; font-size: 1rem; }
+  h2 {
+    font-size: 1.45rem; line-height: 1.25; margin: 3.4rem 0 1rem;
+    padding-top: 1.4rem; border-top: 1px solid var(--rule);
+  }
+  h3 { font-size: 1.12rem; margin: 0 0 0.35rem; line-height: 1.3; }
+  p { margin: 0 0 1rem; }
+  .claim {
+    font-size: clamp(1.25rem, 3.6vw, 1.6rem); line-height: 1.38; margin: 0 0 1.1rem;
+  }
+  .claim strong { color: var(--accent); font-weight: 600; }
+  blockquote {
+    margin: 1.6rem 0; padding: 0.2rem 0 0.2rem 1.1rem;
+    border-left: 3px solid var(--accent); font-style: italic;
+  }
+  blockquote footer { font-style: normal; color: var(--muted); font-size: 0.9rem; margin-top: 0.4rem; }
+  nav { font-size: 0.92rem; margin: 0 0 2.6rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; }
+  .two { display: grid; gap: 1rem; grid-template-columns: 1fr; margin: 1.4rem 0; }
+  @media (min-width: 40rem) { .two { grid-template-columns: 1fr 1fr; } }
+  .card {
+    background: var(--card); border: 1px solid var(--rule); border-radius: 8px;
+    padding: 1.1rem 1.2rem;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  ol.stages { list-style: none; margin: 1.5rem 0 0; padding: 0; }
+  ol.stages > li {
+    position: relative; padding: 0 0 1.9rem 3.4rem; border-left: 2px solid var(--rule);
+    margin-left: 1.1rem;
+  }
+  ol.stages > li:last-child { border-left-color: transparent; padding-bottom: 0; }
+  .stage-num {
+    position: absolute; left: -1.15rem; top: -0.1rem; width: 2.2rem; height: 2.2rem;
+    border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; font-weight: 700; font-size: 0.95rem;
+  }
+  .when { color: var(--muted); font-size: 0.9rem; font-family: -apple-system, Helvetica, Arial, sans-serif; margin: 0 0 0.5rem; }
+  .links { font-size: 0.9rem; margin: 0.6rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .links a {
+    background: var(--tag); border: 1px solid var(--rule); border-radius: 999px;
+    padding: 0.18rem 0.75rem; text-decoration: none;
+  }
+  .links a:hover { border-color: var(--link); }
+  ul.plain { padding-left: 1.2rem; margin: 0 0 1rem; }
+  ul.plain li { margin-bottom: 0.5rem; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; margin: 1rem 0; }
+  th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem 0.55rem 0; border-bottom: 1px solid var(--rule); }
+  th { font-family: -apple-system, Helvetica, Arial, sans-serif; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .tablewrap { overflow-x: auto; }
+  footer.page { margin-top: 4rem; padding-top: 1.4rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+
+<p class="label">The Ghostwriter conjecture</p>
+<h1>On the Origin of Complex Life</h1>
+<p class="byline">Robert Donald Leonhard, J.D., LL.M. · independent research</p>
+
+<p class="claim"><strong>Complex life is a substrate for prokaryotic life.</strong></p>
+<p class="claim">A eukaryotic cell can evolve on its own. A colony of them cannot evolve past a mesh.</p>
+
+<blockquote>
+  “What we observe as the evolution of complex life is really the evolution of its inherited bacteria to manipulate their substrate.”
+  <footer>Leonhard, 20 December 2026</footer>
+</blockquote>
+
+<nav aria-label="On this page">
+  <a href="#view">The view</a>
+  <a href="#stages">The seven stages</a>
+  <a href="#test">How to test it</a>
+  <a href="#more">Where to read more</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<h2 id="view">The view</h2>
+
+<p>Every plant, animal and fungus is built of eukaryotic cells. My claim is that a body made of those cells does not evolve by itself. Every new adaptation of a body is the work of prokaryotes it carries and passes down. The prokaryote is the one evolving, and complex life is the environment it is getting better at shaping.</p>
+
+<p>The reasoning is evolution and game theory, and it has two parts.</p>
+
+<div class="two">
+  <div class="card">
+    <h3>Inside the cell</h3>
+    <p>A eukaryotic cell is a standing truce between two genomes: the archaeal host and the mitochondrion it took in. A single such cell adapts perfectly well by random mutation and natural selection. But a large, coordinated change has to be negotiated across both genomes at once, and most ways of attempting it break the balance that keeps the cell alive.</p>
+  </div>
+  <div class="card">
+    <h3>Across the colony</h3>
+    <p>A mesh is cells that failed to separate after dividing. It is not a body with interests of its own. A mutation arises in one cell and is selected for what it does for that cell. The gene is selfish. For the mesh to gain a new adaptation, the mutation would have to carry its cell out of the colony or somehow be adopted by every other cell. This is a stronger version of the selfish gene, not a softening of it.</p>
+  </div>
+</div>
+
+<p>So eukaryotic cells can form a mesh, and that is the ceiling. Everything above it came in two phases.</p>
+
+<ul class="plain">
+  <li><strong>Coordination.</strong> Prokaryotes first supplied the signal that organises a mesh: direction, polarity, the cue to become a group and not a crowd.</li>
+  <li><strong>Authorship.</strong> Sometime in the Precambrian, some of them acquired the ability to write novel and collected sequence into their hosts.</li>
+</ul>
+
+<p>After that, selection does not stop. It changes what it acts on. The lineage that outcompetes the rest is the one carrying the better editors. The bacterium is a ghostwriter: an unseen author of part of its host's genome, inherited with the egg.</p>
+
+<p class="links">
+  <a href="https://github.com/rdleonhard/ghostwriter-conjecture#the-conjecture-in-plain-words">The conjecture in plain words</a>
+  <a href="https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md">The full paper</a>
+  <a href="https://www.youtube.com/watch?v=X0TY-Jby2uc">Four-minute video</a>
+</p>
+
+<h2 id="stages">The seven stages</h2>
+
+<p>I set out the history of complex life as seven stages. The Ghostwriter conjecture is the engine for all of them. Stages 3 to 7 are scenarios for how it happened, and each has a paper of its own.</p>
+
+<ol class="stages">
+  <li>
+    <span class="stage-num">1</span>
+    <h3>Prokaryotes</h3>
+    <p>Bacteria and archaea, evolving by random mutation and natural selection. This is the background to everything that follows.</p>
+  </li>
+  <li>
+    <span class="stage-num">2</span>
+    <h3>Eukaryotes</h3>
+    <p>Two prokaryotes join and become one cell with two genomes. That cell can evolve on its own. A colony of them cannot evolve past a mesh.</p>
+    <p class="links">
+      <a href="https://github.com/rdleonhard/ghostwriter-conjecture">The Ghostwriter conjecture</a>
+      <a href="https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md">Paper</a>
+    </p>
+  </li>
+  <li>
+    <span class="stage-num">3</span>
+    <h3>The Great Tumor</h3>
+    <p class="when">The first multicellular eukaryote · candidate: the Francevillian biota of Gabon, about 2.1 billion years old</p>
+    <p>The first body had no plan. It was an undifferentiated aggregate of cells that did not photosynthesise, did not diversify, and persisted that way until it went extinct. It had no predator, and it lasted because prokaryotes farmed it.</p>
+    <p class="links">
+      <a href="https://github.com/rdleonhard/great-tumor">Repository</a>
+      <a href="https://github.com/rdleonhard/great-tumor/blob/main/the-great-tumor.md">Paper</a>
+      <a href="https://youtu.be/FKRZtY5Lf4Y">Video</a>
+    </p>
+  </li>
+  <li>
+    <span class="stage-num">4</span>
+    <h3>The Great Flourishing</h3>
+    <p class="when">Prokaryotes expand and adapt on the new food source</p>
+    <p>The mass was a major new food source for prokaryotes. Many specialists lived on its waste. The mass did not change. The life feeding on it did, and the genes for breaking down such cells spread at that time.</p>
+    <p class="links">
+      <a href="https://github.com/rdleonhard/great-flourishing">Repository</a>
+      <a href="https://github.com/rdleonhard/great-flourishing/blob/main/the-great-flourishing.md">Paper</a>
+    </p>
+  </li>
+  <li>
+    <span class="stage-num">5</span>
+    <h3>The Jelly Trees and the Algae</h3>
+    <p class="when">Two lineages break off the first one</p>
+    <p>Bacteria colonised pieces of the mass and shaped them. One lineage settled on the deeper sea floor and absorbed its food: the Jelly Trees. One stayed in shallow, lit water, took in a light-harvesting bacterium, and became the algae.</p>
+    <p class="links">
+      <a href="https://github.com/rdleonhard/jelly-trees">Repository</a>
+      <a href="https://github.com/rdleonhard/jelly-trees/blob/main/the-jelly-trees-and-the-algae.md">Paper</a>
+    </p>
+  </li>
+  <li>
+    <span class="stage-num">6</span>
+    <h3>The Red Dread</h3>
+    <p class="when">Red algae become a universal pressure · an explosion of adaptations, the two Cryogenian freezes, and the death of the first lineage</p>
+    <p>Every animal lineage was exposed to toxic red algae, and adapted to them or went extinct. One response was sleep. Bacteria inherited with the egg detected the light of the red algal spectrum and signalled the animal to stop moving and sink. Melatonin is that signal, and sleep descends from it.</p>
+    <p class="links">
+      <a href="https://github.com/rdleonhard/red-dread">Repository</a>
+      <a href="https://github.com/rdleonhard/red-dread/blob/main/the-red-dread.md">Paper</a>
+    </p>
+  </li>
+  <li>
+    <span class="stage-num">7</span>
+    <h3>After the Red Dread</h3>
+    <p class="when">The gut, the immune response, and the first grazing and swimming animals</p>
+    <p>An early animal lineage parasitised the red algae and ended their dominance. I call it the Alchemist and its descendants the Ros. Animals came out of that period built around their own inherited bacteria, with a gut to hold them, feeding on the algae that once threatened them.</p>
+    <p class="links">
+      <a href="https://github.com/rdleonhard/after-the-red-dread">Repository</a>
+      <a href="https://github.com/rdleonhard/after-the-red-dread/blob/main/after-the-red-dread.md">Paper</a>
+    </p>
+  </li>
+</ol>
+
+<h2 id="test">How to test it</h2>
+
+<p>The claim can be killed. A body of many eukaryotic cells, kept free of prokaryotes, that evolves a new beneficial adaptation not already written in its genome sinks it.</p>
+
+<p>I have no laboratory. Thirteen hypotheses are written out, each of which can fail on its own, with what a result would and would not show. Most can be started from public genomes. The work and the credit are yours.</p>
+
+<div class="tablewrap">
+<table>
+  <thead><tr><th>If you work on</th><th>Start with</th></tr></thead>
+  <tbody>
+    <tr><td><em>Wolbachia</em> and phage WO genomics</td><td>H2 to H6, H10</td></tr>
+    <tr><td>Germ-free flies, worms or mice</td><td>H7</td></tr>
+    <tr><td>Comparative genomics</td><td>H6, H8, H9, H10</td></tr>
+    <tr><td>Developmental bioelectricity</td><td>H11</td></tr>
+    <tr><td>Phage biology, epithelial transcytosis</td><td>H12</td></tr>
+    <tr><td>Algal cultures, the volvocine series, other origins of multicellularity</td><td>H13</td></tr>
+    <tr><td>A population acquiring a complex trait in real time</td><td>H1</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p class="links">
+  <a href="https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/TESTS.md">The thirteen hypotheses</a>
+  <a href="https://github.com/rdleonhard/ghostwriter-conjecture#what-would-prove-it-wrong">What would prove it wrong</a>
+  <a href="https://github.com/rdleonhard/ghostwriter-conjecture/issues/new/choose">Take on a test</a>
+</p>
+
+<h2 id="more">Where to read more</h2>
+
+<div class="tablewrap">
+<table>
+  <thead><tr><th>If you want</th><th>Go to</th></tr></thead>
+  <tbody>
+    <tr><td>The argument, link by link, with sources</td><td><a href="https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md">The paper</a></td></tr>
+    <tr><td>The published findings that bear on it</td><td><a href="https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/supporting-research.md">Supporting research</a></td></tr>
+    <tr><td>Every objection raised so far, and my answers</td><td><a href="https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/RECORD.md">The record</a></td></tr>
+    <tr><td>What I could check myself: a survey of 790 genomes</td><td><a href="https://github.com/rdleonhard/ghostwriter-conjecture/tree/main/analysis/anaplasmataceae-defence-survey">The survey</a></td></tr>
+    <tr><td>The working notes, dated</td><td><a href="https://github.com/rdleonhard/ghostwriter-conjecture/tree/main/journal">The journal</a></td></tr>
+    <tr><td>An interactive walk through the conjecture</td><td><a href="https://rdleonhard.github.io/ghostwriter-conjecture/">Interactive page</a></td></tr>
+    <tr><td>Short films</td><td><a href="https://www.youtube.com/watch?v=X0TY-Jby2uc">The Ghostwriter Conjecture (4:19)</a> · <a href="https://youtu.be/FKRZtY5Lf4Y">The Great Tumor</a></td></tr>
+    <tr><td>What follows for the mind and the body, if it is true</td><td><a href="https://rdleonhard.github.io/ghost-in-the-ship/">The Ghost in the Ship</a></td></tr>
+    <tr><td>What drugs would be doing to the inherited bacterium</td><td><a href="https://github.com/rdleonhard/ghost-under-the-influence">The Ghost Under the Influence</a></td></tr>
+    <tr><td>A browser automaton in which you play the microbe</td><td><a href="https://rdleonhard.github.io/egregore/">Egregore</a></td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="contact">Contact</h2>
+
+<p>If you can run one of the tests, or you know a published result that already settles one, I want to hear from you. Results that go against the conjecture are recorded with the same prominence as results that go for it.</p>
+
+<p class="links">
+  <a href="https://github.com/rdleonhard/ghostwriter-conjecture/issues/new/choose">Open an issue</a>
+  <a href="https://rdleonhard.github.io/rob_profile/">Author profile</a>
+  <a href="https://github.com/rdleonhard">GitHub</a>
+</p>
+
+<footer class="page">
+  <p>Robert Donald Leonhard, J.D., LL.M. (University of Pittsburgh School of Law; West Virginia University College of Law). Independent research.</p>
+  <p>Cite as: Leonhard, R. D. (2026). <em>Complex Life as Constructed Substrate.</em> Working paper. <a href="https://github.com/rdleonhard/ghostwriter-conjecture">github.com/rdleonhard/ghostwriter-conjecture</a></p>
+</footer>
+
+</main>
+</body>
+</html>
